@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="theme-color" content="#0f1115">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="YD">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; media-src 'self' blob:; connect-src 'self' blob: https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>YD</title>
+  <script type="module" crossorigin src="./assets/index-Ih-_yMb4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CTMquq_0.css">
+</head>
+<body>
+<form id="login" autocomplete="off">
+  <input id="pass" type="password" placeholder="Contraseña">
+  <button id="enter">Entrar</button>
+  <p id="error" role="alert"></p>
+</form>
+<section id="chat" hidden>
+  <header><img id="avatar" alt=""><video id="avatarv" autoplay loop muted playsinline hidden></video><strong id="title"></strong><button type="button" id="panic">Pánico</button><button type="button" id="more" class="plain" aria-label="Opciones"><svg viewBox="0 0 24 24"><path d="M12 5h.01M12 12h.01M12 19h.01"/></svg></button></header>
+  <p id="status" role="status"></p>
+  <div class="tab" id="chatview"><input id="find" type="search" placeholder="Buscar en el chat" hidden><input id="bgfile" type="file" accept="image/*" hidden><main id="list"></main><input id="when" type="datetime-local" hidden>
+    <form id="composer"><label class="plain" aria-label="Adjuntar"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><input id="file" type="file" hidden></label><button type="button" id="clock" class="plain" aria-label="Programar"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18"/></svg></button><input id="text" placeholder="Mensaje" maxlength="4000" autocomplete="off"><button type="button" id="mic" class="plain" aria-label="Audio"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button id="send" aria-label="Enviar"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></form></div>
+  <div class="tab" id="gallery" hidden><div id="grid"></div></div>
+  <div class="tab" id="music" hidden><label class="plain">+ Subir música<input id="song" type="file" accept="audio/*" hidden></label><input id="findsong" type="search" placeholder="Buscar canción"><div id="songs"></div><strong id="now"></strong><audio id="player" controls></audio><div class="row"><button id="prev">Anterior</button><button id="shuffle">Aleatorio</button><button id="loop">Repetir</button><button id="next">Siguiente</button></div></div>
+  <div class="tab" id="notesview" hidden><button id="newnote">Nueva nota</button><div id="notelist"></div><div id="editor" hidden><small id="noteby"></small><textarea id="pad" placeholder="Escribe la nota"></textarea><button id="savenotes">Guardar nota</button><button id="closenote" class="plain">Volver</button><button id="delnote" class="plain">Eliminar nota</button></div></div>
+  <div class="tab" id="me" hidden><img id="myphoto" alt="Tu foto"><video id="myvideo" autoplay loop muted playsinline hidden></video><label class="plain">Cambiar foto, GIF o video<input id="photo" type="file" accept="image/*,video/*" hidden></label><input id="newname" placeholder="Nombre" maxlength="30"><textarea id="info" placeholder="Información personal" maxlength="500"></textarea><input id="curpass" type="password" placeholder="Contraseña actual" autocomplete="off">
+  <input id="newpass" type="password" placeholder="Nueva contraseña (opcional)" autocomplete="off">
+  <input id="newpass2" type="password" placeholder="Repetir nueva contraseña" autocomplete="off"><button id="apply">Guardar perfil</button><p id="their"></p><button id="logout" class="plain">Cerrar sesión</button></div>
+  <nav><button data-tab="chatview" class="on">Chat</button><button data-tab="gallery">Media</button><button data-tab="music">Música</button><button data-tab="notesview">Notas</button><button data-tab="me">Perfil</button></nav>
+</section>
+<dialog id="actions"></dialog>
+</body>
+</html>
