@@ -12,8 +12,8 @@
   <meta name="apple-mobile-web-app-title" content="YD">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; media-src 'self' blob:; connect-src 'self' blob: https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'">
 <title>YD</title>
-  <script type="module" crossorigin src="./assets/index-B9eGHsQ5.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D0Es3Hb9.css">
+  <script type="module" crossorigin src="./assets/index-DRdlEKt-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CLDchawt.css">
 </head>
 <body>
 <form id="login" autocomplete="off">
@@ -48,7 +48,10 @@
   </div></div>
   <div class="tab" id="me" hidden><img id="myphoto" alt="Tu foto"><video id="myvideo" autoplay loop muted playsinline hidden></video><label class="plain">Cambiar foto, GIF o video<input id="photo" type="file" accept="image/*,video/*" hidden></label><input id="newname" placeholder="Nombre" maxlength="30"><textarea id="info" placeholder="Información personal" maxlength="500"></textarea><input id="curpass" type="password" placeholder="Contraseña actual" autocomplete="off">
   <input id="newpass" type="password" placeholder="Nueva contraseña (opcional)" autocomplete="off">
-  <input id="newpass2" type="password" placeholder="Repetir nueva contraseña" autocomplete="off"><button id="apply">Guardar perfil</button><p id="their"></p><button id="logout" class="plain">Cerrar sesión</button></div>
+  <input id="newpass2" type="password" placeholder="Repetir nueva contraseña" autocomplete="off"><button id="apply">Guardar perfil</button>
+  <button type="button" id="notifbtn" class="plain">Activar notificaciones</button>
+  <button type="button" id="installbtn" class="plain" hidden>Instalar en este dispositivo</button>
+  <p id="their"></p><button id="logout" class="plain">Cerrar sesión</button></div>
   <nav><button data-tab="chatview" class="on"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4z"/></svg><span>Chat</span></button><button data-tab="gallery"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.4"/><path d="M21 16l-5-5-4 4-3-3-5 5"/></svg><span>Media</span></button><button data-tab="music"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span>Música</span></button><button data-tab="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>Perfil</span></button></nav>
 </section>
 <dialog id="actions"></dialog>
