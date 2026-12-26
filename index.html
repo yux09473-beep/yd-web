@@ -12,8 +12,8 @@
   <meta name="apple-mobile-web-app-title" content="YD">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; media-src 'self' blob:; connect-src 'self' blob: https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'">
 <title>YD</title>
-  <script type="module" crossorigin src="./assets/index-BFW_ACTu.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CvKJbXMQ.css">
+  <script type="module" crossorigin src="./assets/index-vkT4XuSO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-rxnVioMe.css">
 </head>
 <body>
 <form id="login" autocomplete="off">
@@ -28,6 +28,11 @@
   <div id="replybar" hidden><span id="replytext"></span><button type="button" id="cancelreply" class="plain" aria-label="Cancelar respuesta"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><input id="when" type="datetime-local" hidden>
     <form id="composer"><label class="plain" aria-label="Adjuntar"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><input id="file" type="file" hidden></label><button type="button" id="clock" class="plain" aria-label="Programar"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18"/></svg></button><input id="text" placeholder="Mensaje" maxlength="4000" autocomplete="off"><button type="button" id="mic" class="plain" aria-label="Audio"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button id="send" aria-label="Enviar"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></form></div>
   <div class="tab" id="gallery" hidden><div id="grid"></div></div>
+<div id="viewer" hidden>
+  <button type="button" id="viewerclose" class="plain" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" id="vieweropts" class="plain" aria-label="Opciones"><svg viewBox="0 0 24 24"><path d="M12 5h.01M12 12h.01M12 19h.01"/></svg></button>
+  <div id="viewerstage"></div>
+</div>
   <div class="tab" id="music" hidden><label class="plain">+ Subir música<input id="song" type="file" accept="audio/*" hidden></label><input id="findsong" type="search" placeholder="Buscar canción"><div id="songs"></div><strong id="now"></strong><audio id="player"></audio>
   <input id="seek" type="range" min="0" max="1000" value="0">
   <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div>
